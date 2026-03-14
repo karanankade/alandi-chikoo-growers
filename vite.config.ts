@@ -10,6 +10,9 @@ export default defineConfig(({ mode }) => ({
     hmr: {
       overlay: false,
     },
+    allowedHosts: [
+      "alandi-chikoo-growers.onrender.com"
+    ]
   },
   plugins: [react()].filter(Boolean),
   resolve: {
